@@ -1,0 +1,28 @@
+{
+  "name": "中文会议纪要",
+  "description": "结构参考 Meetily 标准模板，并按用户要求调整。",
+  "upstream": "third_party/meetily/UPSTREAM.json",
+  "sections": [
+    {
+      "title": "会议讨论内容",
+      "instruction": "按议题概括现状、问题、方案和不同人员的建议；合并问答，删除重复口头语。闲聊只需简短概括。",
+      "format": "list"
+    },
+    {
+      "title": "会议决议",
+      "instruction": "只列明确确定或达成一致的结论，建议和下次再议不能写成决议。",
+      "format": "list"
+    },
+    {
+      "title": "待办事项",
+      "instruction": "具体任务、明确负责人、原文完成时间及有依据的状态；未说明的负责人、时间写未明确，未说明状态写待确认。",
+      "format": "list",
+      "item_format": "| 待办事项 | 负责人 | 完成时间 | 状态 |"
+    },
+    {
+      "title": "待确认事项",
+      "instruction": "只列真正未确定的方案、分工或时间，没有内容时省略。",
+      "format": "list"
+    }
+  ]
+}

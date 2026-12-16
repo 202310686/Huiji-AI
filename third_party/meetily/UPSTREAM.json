@@ -1,0 +1,20 @@
+{
+  "project": "meetily",
+  "repository": "https://github.com/Zackriya-Solutions/meetily",
+  "commit": "a2cb62e827da7ef59f65064c97233efb2313878e",
+  "license": "MIT",
+  "files": {
+    "LICENSE.md": {
+      "url": "https://github.com/Zackriya-Solutions/meetily/blob/a2cb62e827da7ef59f65064c97233efb2313878e/LICENSE.md",
+      "sha256": "4a7c284ffd75a00f39e4e0382951bb51b415e9e86a693a8aa5e838042542ba49"
+    },
+    "frontend/src-tauri/templates/standard_meeting.json": {
+      "url": "https://github.com/Zackriya-Solutions/meetily/blob/a2cb62e827da7ef59f65064c97233efb2313878e/frontend/src-tauri/templates/standard_meeting.json",
+      "sha256": "c1992a9be044c2d4c4dc3c2f96a6968c4c083a7bf88ebfca677923e98f55eeb1"
+    },
+    "frontend/src-tauri/templates/README.md": {
+      "url": "https://github.com/Zackriya-Solutions/meetily/blob/a2cb62e827da7ef59f65064c97233efb2313878e/frontend/src-tauri/templates/README.md",
+      "sha256": "0aa9c448beca3c23449b1cdc6cc56884814b5dc978586805f71dc09fbc48d50f"
+    }
+  }
+}
